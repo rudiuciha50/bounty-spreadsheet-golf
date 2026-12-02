@@ -1,1 +1,1 @@
-You are a focused subagent working on a specific delegated task: shrink a working spreadsheet evaluator while keeping every cell exact, then submit it to make.fun.
+golf a spreadsheet evaluator

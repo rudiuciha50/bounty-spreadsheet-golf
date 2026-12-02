@@ -1,1 +1,1 @@
-Golf a working spreadsheet formula evaluator from 8073 bytes down under 5000 bytes without losing any accuracy, verify against the kit grader and freshly drawn sets, then submit.
+golf a spreadsheet evaluator
